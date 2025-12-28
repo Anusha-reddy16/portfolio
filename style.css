@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  color: #1f2933;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Header */
+.header {
+  background: #0f172a;
+  color: #fff;
+  padding: 20px 0;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Hero */
+.hero {
+  background: #f8fafc;
+  padding: 80px 0;
+}
+
+.hero-content h2 {
+  font-size: 36px;
+}
+
+.hero-content p {
+  margin-top: 10px;
+  max-width: 600px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 28px;
+  background: #2563eb;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+/* Sections */
+.section {
+  padding: 70px 0;
+}
+
+.section h3 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.bg-light {
+  background: #f1f5f9;
+}
+
+.bg-dark {
+  background: #0f172a;
+  color: #fff;
+}
+
+/* Skills */
+.skills-group {
+  margin-bottom: 15px;
+}
+
+.skills-group span {
+  display: inline-block;
+  background: #e5e7eb;
+  padding: 8px 15px;
+  margin: 6px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* Projects */
+.project {
+  margin-bottom: 25px;
+}
+
+/* Education */
+.education-list li {
+  margin-bottom: 15px;
+}
+
+/* Footer */
+.footer {
+  background: #020617;
+  color: #cbd5f5;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+  }
+}
+/* Theme Toggle Button */
+.theme-btn {
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Dark Mode */
+body.dark {
+  background: #020617;
+  color: #e5e7eb;
+}
+
+body.dark .header,
+body.dark .footer {
+  background: #020617;
+}
+
+body.dark .hero,
+body.dark .bg-light {
+  background: #020617;
+}
+
+body.dark .section {
+  background: #020617;
+}
+
+body.dark a {
+  color: #93c5fd;
+}
+
+body.dark .skills-group span {
+  background: #1e293b;
+  color: #e5e7eb;
+}
+
+body.dark .btn {
+  background: #3b82f6;
+}
+
+body.dark .project {
+  color: #e5e7eb;
+}
+
